@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio | Mileni Joyas</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-content">
+<a class="brand" href="index.html" aria-label="Ir al inicio">
+<img src="Imagenes para tp/Logo transparente.jpeg" alt="Logo de la marca" class="brand-logo">
+</a>
+<nav class="main-nav" aria-label="Principal">
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+<ul id="nav-menu">
+<li><a href="index.html" class="active" target="_blank" rel="noopener">Inicio</a></li>
+<li><a href="collares.html" target="_blank" rel="noopener">Collares</a></li>
+<li><a href="anillos.html" target="_blank" rel="noopener">Anillos</a></li>
+<li><a href="aros.html" target="_blank" rel="noopener">Aros</a></li>
+<li><a href="promociones.html" target="_blank" rel="noopener">Promociones</a></li>
+<li><a href="sobre-mileni.html" target="_blank" rel="noopener">Sobre Mileni</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="banner-section">
+<img src="Imagenes para tp/Banner.jpeg" alt="Banner Mileni Joyas" class="banner-image">
+</section>
+
+<section class="category-section">
+<div class="container">
+<h2>Descubrí nuestras colecciones</h2>
+<div class="category-grid">
+<a href="collares.html" class="category-card" target="_blank" rel="noopener">
+<div class="category-card-image">
+<img src="Imagenes para tp/collares.jpeg" alt="Collares">
+<span>Imagen de Collares</span>
+</div>
+<div class="category-card-content">
+<h3>Collares</h3>
+<p>Piezas elegantes que complementan tu estilo</p>
+</div>
+</a>
+<a href="anillos.html" class="category-card" target="_blank" rel="noopener">
+<div class="category-card-image">
+<img src="Imagenes para tp/anillos.jpeg" alt="Anillos">
+<span>Imagen de Anillos</span>
+</div>
+<div class="category-card-content">
+<h3>Anillos</h3>
+<p>Diseños únicos para expresar tu personalidad</p>
+</div>
+</a>
+<a href="aros.html" class="category-card" target="_blank" rel="noopener">
+<div class="category-card-image">
+<img src="Imagenes para tp/aros.jpeg" alt="Aros">
+<span>Imagen de Aros</span>
+</div>
+<div class="category-card-content">
+<h3>Aros</h3>
+<p>Accesorios que iluminan tu mirada</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="intro container">
+<h2>Bienvenidos</h2>
+<p>Bienvenidos al universo de Mileni, un espacio donde la elegancia se encuentra con la autenticidad.
+  Nuestras joyas no solo complementan tu look: te acompañan en los momentos que más recordás.
+  Cada diseño tiene un significado y busca resaltar lo que te hace única.
+  Creemos que una joya no es solo un accesorio, sino una forma de expresión. Por eso, cada una de nuestras piezas está pensada para inspirarte, para hacerte sentir especial y recordarte que el brillo más lindo es el que llevás dentro. 💖</p>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<div class="footer-content">
+<div class="footer-info">
+<p><strong>Contacto</strong></p>
+<p>📧 <a href="mailto:milenijoyas@gmail.com">milenijoyas@gmail.com</a></p>
+<p>📱 <a href="tel:+5491123456789">+54 9 11 2345-6789</a></p>
+</div>
+<div class="footer-social">
+<p><strong>Redes Sociales</strong></p>
+<p>📷 <a href="https://instagram.com/Joyas.Mileni" target="_blank" rel="noopener">@Joyas.Mileni</a></p>
+<p>🎵 <a href="https://tiktok.com/@mileni.joyeria" target="_blank" rel="noopener">@mileni.joyeria</a></p>
+</div>
+</div>
+<p class="footer-copyright">&copy; 2025 Mileni joyas. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<script>
+// Navegación responsive básica sin dependencias
+(function(){
+  var btn = document.querySelector('.nav-toggle');
+  var menu = document.getElementById('nav-menu');
+  if (!btn || !menu) return;
+  btn.addEventListener('click', function(){
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    menu.classList.toggle('open');
+  });
+})();
+</script>
+</body>
+</html>
+
+

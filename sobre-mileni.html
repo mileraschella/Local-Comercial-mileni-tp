@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre Mileni | Mileni Joyas</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container header-content">
+<a class="brand" href="index.html" aria-label="Ir al inicio">
+<img src="Imagenes para tp/Logo transparente.jpeg" alt="Logo de la marca" class="brand-logo">
+</a>
+<nav class="main-nav" aria-label="Principal">
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+<ul id="nav-menu">
+<li><a href="index.html" target="_blank" rel="noopener">Inicio</a></li>
+<li><a href="collares.html" target="_blank" rel="noopener">Collares</a></li>
+<li><a href="anillos.html" target="_blank" rel="noopener">Anillos</a></li>
+<li><a href="aros.html" target="_blank" rel="noopener">Aros</a></li>
+<li><a href="promociones.html" target="_blank" rel="noopener">Promociones</a></li>
+<li><a href="sobre-mileni.html" class="active" target="_blank" rel="noopener">Sobre Mileni</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="about-hero">
+<div class="container">
+<div class="about-content">
+<div class="about-text">
+<h1>Sobre Mileni</h1>
+<p class="lead">Un emprendimiento de joyería que crea piezas significativas para acompañarte en cada momento especial.</p>
+</div>
+<div class="about-image-small">
+<img src="Imagenes para tp/imagen creadora.jpg" alt="Fundadora de Mileni">
+</div>
+</div>
+</div>
+</section>
+
+<section class="about-story">
+<div class="container">
+<div class="story-content">
+<h2>Nuestra Historia</h2>
+<p>Mileni nació como un proyecto personal, inspirado en la pasión por los detalles y el significado detrás de cada pieza. El deseo de crear algo propio que reflejara mi esencia y permitiera que otras personas también pudieran expresarse a través de los accesorios.</p>
+</div>
+</div>
+</section>
+
+<section class="about-values">
+<div class="container">
+<div class="values-grid">
+<div class="value-card">
+<h3>Misión</h3>
+<p>Crear joyas que vayan más allá de lo estético, acompañando a cada persona con piezas que transmitan confianza, elegancia y personalidad.</p>
+</div>
+<div class="value-card">
+<h3>Visión</h3>
+<p>Consolidarnos como una marca reconocida por su autenticidad y conexión emocional, creciendo sin perder la esencia con la que empezó todo.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p>&copy; 2025 Mileni joyas. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.querySelector('.nav-toggle');
+  var menu = document.getElementById('nav-menu');
+  if (!btn || !menu) return;
+  btn.addEventListener('click', function(){
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    menu.classList.toggle('open');
+  });
+})();
+</script>
+</body>
+</html>
+
+
